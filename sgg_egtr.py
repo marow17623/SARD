@@ -20,7 +20,7 @@ from graphviz import Graph
 from egtr.model.deformable_detr import DeformableDetrConfig, DeformableDetrFeatureExtractor
 from egtr.model.egtr import DetrForSceneGraphGeneration
 from egtr.util.box_ops import rescale_bboxes
-from tools import NMS_Adjecter
+from csard_utils import NMS_Adjecter
 
 def argsort_desc(scores):
     """

@@ -16,7 +16,7 @@ from graphviz import Graph
 
 # local project modules
 from reltr.reltr import RelTr
-from tools import NMS_Adjecter
+from csard_utils import NMS_Adjecter
 
 def argsort_desc(scores):
     """

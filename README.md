@@ -1,3 +1,7 @@
+# Scene-Specific Anomalous Relationship Detection Using Scene Graph Summarization
+Yu-Chen Lai, Motoharu Sonogashira, Itthisak Phueaksri, Yasutomo Kawanishi; Proceedings of the Computer Vision and Pattern Recognition Conference (CVPR) Workshops, 2025, pp. 3995-4003
+[paper link](https://openaccess.thecvf.com/content/CVPR2025W/VAND/html/Lai_Scene-Specific_Anomalous_Relationship_Detection_Using_Scene_Graph_Summarization_CVPRW_2025_paper.html)
+
 ## Set environment variables
 Create the configuration file `~/.bash_profile` (only first time) 
 ```linux
@@ -39,7 +43,7 @@ pip install -r requirements.txt
 ```
 
 ## Download SGG model's pretrained weight ([EGTR](https://github.com/naver-ai/egtr) and [RelTr](https://github.com/yrcong/RelTR) pretrained on Visual Genome)
-This folder contains pretrained weights released by the author of egtr in August 2024. Please download and unzip it. [Download](https://drive.google.com/drive/folders/1XRAvHtJZ6kYAkVodQOLQKfJHRL0Ok1Ka?usp=sharing)
+This folder contains pretrained weights released by the author of egtr in August 2024. Please download and unzip it. [Download](https://drive.google.com/file/d/1A_413WsLSYd3rN6GXRqpwgUwIKp3OEhU/view?usp=drive_link)
 Please place it under the SARD project. The file structure is as follows:
 
 ``` nginx
@@ -53,7 +57,7 @@ SARD/
 
 ## Prepare dataset
 [Download SARD indoor dataset
-](https://drive.google.com/drive/u/0/folders/15BFwtRfqTSSifxejRDGJeGpfUms3LRmQ)
+](https://drive.google.com/file/d/1UEuMjpYOqxjKX1BQAZJ2v-tHMl234Reh/view?usp=drive_link)
 
 The data structure is as follows:
 
